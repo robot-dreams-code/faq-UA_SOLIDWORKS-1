@@ -1,12 +1,12 @@
-key,value
-course_name,Product Manager PRO
-course_subtitle,"Відповіді на часті запитання про навчання, оплату, сертифікат і доступ до матеріалів курсу."
-subbrand,faq
-tags,"онлайн-курс, 4 місяці, junior-middle"
-accent,#4BD86A
-site_url,https://robotdreams.cc
-site_label,robotdreams.cc
-contact_title,Не знайшли відповідь?
-contact_text,"Напишіть у підтримку — відповімо в робочий час."
-contact_label,Написати в підтримку
-contact_url,https://robotdreams.cc
+"key","value"
+"course_name","3D-моделювання в SolidWorks"
+"course_subtitle","Відповіді на часті запитання про навчання на курсі."
+"subbrand","faq"
+"tags","онлайн-курс, 21 заняття, junior"
+"accent","#4BD86A"
+"site_url","https://robotdreams.cc/uk/course/3d-modelyuvannya-v-solidworks"
+"site_label","Сторінка курсу"
+"contact_title","Не знайшли відповідь?"
+"contact_text","Напишіть у Slack-канал, який створено для запитань студентів цього потоку."
+"contact_label","Відкрити Slack-канал"
+"contact_url","https://robotdreamscc.slack.com/archives/C0CLZF4PN9W"
