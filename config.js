@@ -6,7 +6,7 @@
 window.FAQ_CONFIG = {
   // ID таблиці з її адреси: https://docs.google.com/spreadsheets/d/<ОСЬ_ЦЕЙ_ID>/edit
   // Таблиця має бути відкрита: «Усі, хто має посилання — Читач».
-  sheetId: "",
+  sheetId: "1MZGSh35fUXSFVsMFjgRNdaMTNtevJTKcu066dta5KJc",
 
   // Назви вкладок у таблиці
   faqSheet: "faq",
